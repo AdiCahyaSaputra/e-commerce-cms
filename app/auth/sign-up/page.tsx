@@ -50,7 +50,7 @@ export default function SignUpPage() {
   }
 
   return (
-    <AuthShell title="Create your account" subtitle="Join Lumen to buy presets and download instantly.">
+    <AuthShell title="Create your account" subtitle="Join PixelTone to buy presets and download instantly.">
       <form onSubmit={handleSignUp} className="flex flex-col gap-5">
         <div className="flex flex-col gap-2">
           <Label htmlFor="email">Email</Label>

@@ -43,7 +43,7 @@ export default async function AdminPage() {
         <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4">
           <Link href="/admin" className="flex items-center gap-2">
             <Aperture className="h-6 w-6 text-primary" />
-            <span className="text-lg font-semibold tracking-tight">Lumen CMS</span>
+            <span className="text-lg font-semibold tracking-tight">PixelTone CMS</span>
           </Link>
           <div className="flex items-center gap-3">
             <Link

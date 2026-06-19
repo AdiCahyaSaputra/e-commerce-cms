@@ -16,7 +16,7 @@ export function AuthShell({
       <div className="w-full max-w-md">
         <Link href="/" className="mb-8 flex items-center justify-center gap-2">
           <Aperture className="h-6 w-6 text-primary" />
-          <span className="text-lg font-semibold tracking-tight">Lumen</span>
+          <span className="text-lg font-semibold tracking-tight">PixelTone</span>
         </Link>
         <div className="rounded-xl border border-border bg-card p-8">
           <h1 className="text-2xl font-semibold tracking-tight text-balance">{title}</h1>

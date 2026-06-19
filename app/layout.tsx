@@ -11,7 +11,7 @@ const geistMono = Geist_Mono({
 })
 
 export const metadata: Metadata = {
-  title: 'Lumen — Presets & Reels Templates for Creators',
+  title: 'PixelTone — Presets & Reels Templates for Creators',
   description:
     'A curated marketplace of premium Lightroom presets and Instagram Reels templates. Buy once, download instantly.',
   generator: 'v0.app',
