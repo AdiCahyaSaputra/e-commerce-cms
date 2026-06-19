@@ -13,7 +13,7 @@ export async function SiteHeader() {
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4">
         <Link href="/" className="flex items-center gap-2">
           <Aperture className="h-6 w-6 text-primary" />
-          <span className="text-lg font-semibold tracking-tight">Lumen</span>
+          <span className="text-lg font-semibold tracking-tight">PixelTone</span>
         </Link>
 
         <nav className="hidden items-center gap-1 md:flex">
