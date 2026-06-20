@@ -2,6 +2,7 @@ import Link from "next/link"
 import { ImageIcon } from "lucide-react"
 import { type Product, CATEGORY_LABELS, formatPrice } from "@/lib/types"
 import { Badge } from "@/components/ui/badge"
+import Image from 'next/image'
 
 export function ProductCard({ product }: { product: Product }) {
   return (
@@ -12,7 +13,7 @@ export function ProductCard({ product }: { product: Product }) {
       <div className="relative aspect-[4/3] w-full overflow-hidden bg-muted">
         {product.cover_pathname ? (
           // eslint-disable-next-line @next/next/no-img-element
-          <img
+          <Image
             src={`/api/cover?productId=${product.id}`}
             alt={product.title}
             className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"

@@ -8,6 +8,7 @@ import { type Product, CATEGORY_LABELS, formatPrice } from "@/lib/types"
 import { Button } from "@/components/ui/button"
 import { Badge } from "@/components/ui/badge"
 import { ProductForm } from "@/components/admin/product-form"
+import Image from 'next/image'
 
 export function AdminProducts({ initialProducts }: { initialProducts: Product[] }) {
   const router = useRouter()
@@ -73,7 +74,7 @@ export function AdminProducts({ initialProducts }: { initialProducts: Product[] 
                       <div className="flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-md bg-muted">
                         {product.cover_pathname ? (
                           // eslint-disable-next-line @next/next/no-img-element
-                          <img
+                          <Image
                             src={`/api/cover?productId=${product.id}`}
                             alt=""
                             className="h-full w-full object-cover"

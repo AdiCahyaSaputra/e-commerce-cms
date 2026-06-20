@@ -7,6 +7,7 @@ import { SiteFooter } from "@/components/site-footer"
 import { Badge } from "@/components/ui/badge"
 import { buttonVariants } from "@/components/ui/button"
 import { type Product, CATEGORY_LABELS } from "@/lib/types"
+import Image from 'next/image'
 
 export const dynamic = "force-dynamic"
 
@@ -47,8 +48,7 @@ export default async function LibraryPage() {
               <div key={product.id} className="flex flex-col overflow-hidden rounded-xl border border-border bg-card">
                 <div className="relative aspect-[4/3] w-full bg-muted">
                   {product.cover_pathname ? (
-                    // eslint-disable-next-line @next/next/no-img-element
-                    <img
+                    <Image
                       src={`/api/cover?productId=${product.id}`}
                       alt={product.title}
                       className="h-full w-full object-cover"
